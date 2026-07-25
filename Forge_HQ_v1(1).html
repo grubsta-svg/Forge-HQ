@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge HQ v1</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#141414;color:#eee}
+header{background:#202020;border-bottom:3px solid #d66a00;padding:20px}
+h1{margin:0;color:#ff8c1a}
+.hero,.card{background:#242424;border:1px solid #3a3a3a;border-radius:12px;padding:16px;margin:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;padding:12px}
+.progress{height:10px;background:#333;border-radius:8px;overflow:hidden}
+.bar{height:100%;width:0;background:#ff8c1a}
+label{display:block;margin:6px 0}
+input,textarea{width:100%;box-sizing:border-box;background:#1a1a1a;color:#fff;border:1px solid #555;border-radius:6px;padding:8px;margin-top:6px}
+button{background:#ff8c1a;color:#111;border:none;padding:10px 14px;border-radius:8px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<h1>🔨 Forge HQ</h1>
+<div>JunkHouse 3D Creator Command Centre</div>
+</header>
+
+<div class="hero">
+<h2>Today's Mission</h2>
+<p>Complete your daily tasks, move one project forward and record one new idea.</p>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<p><span id="done">0</span>/8 tasks complete</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<h3>Daily Tasks</h3>
+<label><input class="t" type="checkbox"> Daily Check-in</label>
+<label><input class="t" type="checkbox"> Like a model</label>
+<label><input class="t" type="checkbox"> Favourite a model</label>
+<label><input class="t" type="checkbox"> Download 30 models</label>
+<label><input class="t" type="checkbox"> Watch reward ads</label>
+<label><input class="t" type="checkbox"> Finish a print</label>
+<label><input class="t" type="checkbox"> Reply to comments</label>
+<label><input class="t" type="checkbox"> Record one idea</label>
+</div>
+
+<div class="card">
+<h3>CuvaCoin Tracker</h3>
+<input placeholder="Today's Points">
+<input placeholder="Weekly Total">
+<input placeholder="Monthly Total">
+</div>
+
+<div class="card">
+<h3>Current Project</h3>
+<textarea placeholder="Current project..."></textarea>
+</div>
+
+<div class="card">
+<h3>Idea Vault</h3>
+<textarea placeholder="Capture ideas..."></textarea>
+</div>
+
+<div class="card">
+<h3>Key Stats</h3>
+<input placeholder="Followers">
+<input placeholder="Likes">
+<input placeholder="Models">
+<input placeholder="Downloads">
+</div>
+
+<div class="card">
+<h3>Forge's Recommendation</h3>
+<p>Finish, test, photograph and upload before starting the next project.</p>
+<button>Start Today's Mission</button>
+</div>
+</div>
+
+<script>
+const t=[...document.querySelectorAll('.t')],d=document.getElementById('done'),b=document.getElementById('bar');
+const saved=JSON.parse(localStorage.getItem('forgeTasks')||'[]');
+t.forEach((x,i)=>{if(saved[i])x.checked=true;x.onchange=update;});
+function update(){
+ let c=t.filter(x=>x.checked).length;
+ d.textContent=c;
+ b.style.width=(c/t.length*100)+'%';
+ localStorage.setItem('forgeTasks',JSON.stringify(t.map(x=>x.checked)));
+}
+update();
+</script>
+</body>
+</html>
