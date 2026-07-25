@@ -1,10 +1,5 @@
-# Forge HQ Build 1
+# Forge HQ Build 2
 
 Replace the files in your GitHub Pages repository with these files.
 
-Features:
-- Desktop dashboard
-- Sidebar navigation
-- Daily Tasks with local saving
-- Workshop Notes with local saving
-- Placeholder pages for future builds
+Open index.html locally to test, then commit and push with GitHub Desktop.

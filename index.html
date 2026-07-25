@@ -1,61 +1,60 @@
 <!DOCTYPE html>
-<html><head>
-<meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Forge HQ Build 1</title>
+<title>Forge HQ</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="sidebar">
-<h2>🔨 Forge HQ</h2>
-<button class="nav active" data-page="dashboard">Dashboard</button>
-<button class="nav" data-page="tasks">Daily Tasks</button>
-<button class="nav" data-page="prints">Print Library</button>
-<button class="nav" data-page="profiles">Print Profiles</button>
-<button class="nav" data-page="ideas">Ideas</button>
-<button class="nav" data-page="projects">Projects</button>
-</div>
-
-<div class="main">
+<div class="app">
+<aside class="sidebar">
+<h1>🔨 Forge HQ</h1>
+<nav>
+<button class="nav active" data-page="dashboard">🏠 Dashboard</button>
+<button class="nav" data-page="tasks">📅 Daily Tasks</button>
+<button class="nav" data-page="library">🖨 Print Library</button>
+<button class="nav" data-page="profiles">⚙ Print Profiles</button>
+<button class="nav" data-page="ideas">💡 Ideas</button>
+<button class="nav" data-page="projects">📂 Projects</button>
+</nav>
+</aside>
+<main>
 <header>
-<h1>JunkHouse 3D</h1>
-<div id="today"></div>
+<div>
+<h2>JunkHouse 3D</h2>
+<p id="date"></p>
+</div>
 </header>
 
 <section id="dashboard" class="page">
-<div class="card"><h2>Today's Focus</h2>
-<ul>
-<li>Finish current print</li>
-<li>Photograph finished model</li>
-<li>Upload to Creality Cloud</li>
-</ul>
-</div>
 <div class="grid">
-<div class="card"><h3>Followers</h3><p>641</p></div>
-<div class="card"><h3>Likes</h3><p>8,500</p></div>
-<div class="card"><h3>Current Project</h3><p>Articulated Cat</p></div>
-<div class="card"><h3>Workshop Notes</h3>
-<textarea id="notes" placeholder="Quick notes..."></textarea>
+<div class="card"><h3>Today's Focus</h3><input id="focus" placeholder="What are you working on?"></div>
+<div class="card"><h3>Current Project</h3><input id="project" placeholder="Project name"></div>
+<div class="card"><h3>Workshop Notes</h3><textarea id="notes"></textarea></div>
+<div class="card"><h3>Quick Actions</h3>
+<button>+ New Print</button>
+<button>+ Add Idea</button>
 </div>
 </div>
 </section>
 
 <section id="tasks" class="page hidden">
 <div class="card">
-<h2>Daily Tasks</h2>
-<label><input type="checkbox" class="task"> Daily Check-in</label>
-<label><input type="checkbox" class="task"> Finish Print</label>
-<label><input type="checkbox" class="task"> Photograph Print</label>
-<label><input type="checkbox" class="task"> Upload Model</label>
-<label><input type="checkbox" class="task"> Reply to Comments</label>
-<p><strong>Progress:</strong> <span id="progress">0/5</span></p>
+<h3>Daily Tasks</h3>
+<input id="taskInput" placeholder="New task">
+<button id="addTask">Add</button>
+<div class="progress"><div id="bar"></div></div>
+<ul id="tasksList"></ul>
+<button id="reset">Reset</button>
 </div>
 </section>
 
-<section id="prints" class="page hidden"><div class="card"><h2>Print Library</h2><p>Coming in Build 2.</p></div></section>
-<section id="profiles" class="page hidden"><div class="card"><h2>Print Profiles</h2><p>Coming in Build 2.</p></div></section>
-<section id="ideas" class="page hidden"><div class="card"><h2>Ideas</h2><p>Coming in Build 2.</p></div></section>
-<section id="projects" class="page hidden"><div class="card"><h2>Projects</h2><p>Coming in Build 2.</p></div></section>
+<section id="library" class="page hidden"><div class="card"><h3>Print Library</h3><p>Coming in Build 3.</p></div></section>
+<section id="profiles" class="page hidden"><div class="card"><h3>Print Profiles</h3><p>Coming soon.</p></div></section>
+<section id="ideas" class="page hidden"><div class="card"><h3>Ideas</h3><p>Capture ideas here.</p></div></section>
+<section id="projects" class="page hidden"><div class="card"><h3>Projects</h3><p>Manage projects here.</p></div></section>
+</main>
 </div>
 <script src="app.js"></script>
 </body></html>
