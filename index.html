@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge HQ Build 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar">
+<h2>🔨 Forge HQ</h2>
+<button class="nav active" data-page="dashboard">Dashboard</button>
+<button class="nav" data-page="tasks">Daily Tasks</button>
+<button class="nav" data-page="prints">Print Library</button>
+<button class="nav" data-page="profiles">Print Profiles</button>
+<button class="nav" data-page="ideas">Ideas</button>
+<button class="nav" data-page="projects">Projects</button>
+</div>
+
+<div class="main">
+<header>
+<h1>JunkHouse 3D</h1>
+<div id="today"></div>
+</header>
+
+<section id="dashboard" class="page">
+<div class="card"><h2>Today's Focus</h2>
+<ul>
+<li>Finish current print</li>
+<li>Photograph finished model</li>
+<li>Upload to Creality Cloud</li>
+</ul>
+</div>
+<div class="grid">
+<div class="card"><h3>Followers</h3><p>641</p></div>
+<div class="card"><h3>Likes</h3><p>8,500</p></div>
+<div class="card"><h3>Current Project</h3><p>Articulated Cat</p></div>
+<div class="card"><h3>Workshop Notes</h3>
+<textarea id="notes" placeholder="Quick notes..."></textarea>
+</div>
+</div>
+</section>
+
+<section id="tasks" class="page hidden">
+<div class="card">
+<h2>Daily Tasks</h2>
+<label><input type="checkbox" class="task"> Daily Check-in</label>
+<label><input type="checkbox" class="task"> Finish Print</label>
+<label><input type="checkbox" class="task"> Photograph Print</label>
+<label><input type="checkbox" class="task"> Upload Model</label>
+<label><input type="checkbox" class="task"> Reply to Comments</label>
+<p><strong>Progress:</strong> <span id="progress">0/5</span></p>
+</div>
+</section>
+
+<section id="prints" class="page hidden"><div class="card"><h2>Print Library</h2><p>Coming in Build 2.</p></div></section>
+<section id="profiles" class="page hidden"><div class="card"><h2>Print Profiles</h2><p>Coming in Build 2.</p></div></section>
+<section id="ideas" class="page hidden"><div class="card"><h2>Ideas</h2><p>Coming in Build 2.</p></div></section>
+<section id="projects" class="page hidden"><div class="card"><h2>Projects</h2><p>Coming in Build 2.</p></div></section>
+</div>
+<script src="app.js"></script>
+</body></html>
