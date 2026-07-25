@@ -1,60 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Forge HQ</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge HQ</title><link rel="stylesheet" href="style.css"></head><body>
 <div class="app">
 <aside class="sidebar">
 <h1>🔨 Forge HQ</h1>
-<nav>
 <button class="nav active" data-page="dashboard">🏠 Dashboard</button>
 <button class="nav" data-page="tasks">📅 Daily Tasks</button>
 <button class="nav" data-page="library">🖨 Print Library</button>
 <button class="nav" data-page="profiles">⚙ Print Profiles</button>
 <button class="nav" data-page="ideas">💡 Ideas</button>
 <button class="nav" data-page="projects">📂 Projects</button>
-</nav>
 </aside>
 <main>
-<header>
-<div>
-<h2>JunkHouse 3D</h2>
-<p id="date"></p>
-</div>
-</header>
+<header><h2>JunkHouse 3D</h2><div id="date"></div></header>
 
 <section id="dashboard" class="page">
-<div class="grid">
-<div class="card"><h3>Today's Focus</h3><input id="focus" placeholder="What are you working on?"></div>
-<div class="card"><h3>Current Project</h3><input id="project" placeholder="Project name"></div>
+<div class="card"><h3>Today's Focus</h3><input id="focus"></div>
+<div class="card"><h3>Current Project</h3><input id="project"></div>
 <div class="card"><h3>Workshop Notes</h3><textarea id="notes"></textarea></div>
-<div class="card"><h3>Quick Actions</h3>
-<button>+ New Print</button>
-<button>+ Add Idea</button>
-</div>
-</div>
 </section>
 
 <section id="tasks" class="page hidden">
 <div class="card">
-<h3>Daily Tasks</h3>
 <input id="taskInput" placeholder="New task">
-<button id="addTask">Add</button>
+<button id="addTask">Add Task</button>
 <div class="progress"><div id="bar"></div></div>
 <ul id="tasksList"></ul>
-<button id="reset">Reset</button>
+<button id="resetTasks">Reset</button>
 </div>
 </section>
 
-<section id="library" class="page hidden"><div class="card"><h3>Print Library</h3><p>Coming in Build 3.</p></div></section>
-<section id="profiles" class="page hidden"><div class="card"><h3>Print Profiles</h3><p>Coming soon.</p></div></section>
-<section id="ideas" class="page hidden"><div class="card"><h3>Ideas</h3><p>Capture ideas here.</p></div></section>
-<section id="projects" class="page hidden"><div class="card"><h3>Projects</h3><p>Manage projects here.</p></div></section>
-</main>
-</div>
+<section id="library" class="page hidden"><div class="card">Print Library (Build 3)</div></section>
+<section id="profiles" class="page hidden"><div class="card">Print Profiles</div></section>
+<section id="ideas" class="page hidden"><div class="card">Ideas</div></section>
+<section id="projects" class="page hidden"><div class="card">Projects</div></section>
+
 <script src="app.js"></script>
-</body></html>
+</main></div></body></html>
